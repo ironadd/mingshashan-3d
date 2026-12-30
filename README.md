@@ -1,8 +1,13 @@
-# 鸣沙山月牙泉 · 敦煌
+# 鸣沙山月牙泉 · 敦煌 ｜ Crescent Lake, Dunhuang
 
-[在线游览](https://ironadd.github.io/mingshashan-3d/) · [从中门登山再到泉边](https://ironadd.github.io/mingshashan-3d/#gate/walk/11/0) · [乘驼](https://ironadd.github.io/mingshashan-3d/#camel/walk/2/0) · [下载 Blender 与 GLB 模型包](https://github.com/ironadd/mingshashan-3d/releases/latest/download/mingshashan-3d-models.zip)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/mingshashan-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/mingshashan-3d/releases/latest/download/mingshashan-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
 
-![鸣沙山月牙泉和鸣月阁，Blender 渲染](docs/preview.jpg)
+骑骆驼越过沙脊，沿柳荫看鸣月阁倒映在月牙泉中。<br>
+[Ride a camel through the dunes](https://ironadd.github.io/mingshashan-3d/#camel/walk/2/0) to the eastern ridge and look down on Crescent Lake. Walk through the pavilion court, then follow the willows to the reflection at the western end.
+
+[![鸣沙山月牙泉和鸣月阁，Blender 渲染](docs/preview.jpg)](https://ironadd.github.io/mingshashan-3d/)
+
+[从中门登山再到泉边](https://ironadd.github.io/mingshashan-3d/#gate/walk/11/0) · [乘驼](https://ironadd.github.io/mingshashan-3d/#camel/walk/2/0)
 
 从中门向南，过民俗博物馆和鸣月广场，在夫妻柳下转向小泉湾。登山木梯铺在沙坡上，到了山脊，回头就能看到泉水和阁楼。下山绕过沙谷，从东门进院，穿过北门沿柳荫走到泉西端，看水中的重檐。
 
@@ -57,3 +62,21 @@ blender -b --factory-startup -P tools/blender_scene.py -- --glb exports/mingshas
 - [双峰驼侧面](https://commons.wikimedia.org/wiki/File:Bactrian.camel.sideon.arp.jpg)、[驼队与牵绳](https://commons.wikimedia.org/wiki/File:Bactrian_Camel_Chain_(28435151728).jpg)、[鸣沙山驼队](https://commons.wikimedia.org/wiki/File:Camels_at_the_Mingsha_Dunes.jpg)。
 - 位置与方位参考[月牙泉](https://www.openstreetmap.org/way/1308452182)和[鸣月阁](https://www.openstreetmap.org/way/751320243)的地图标注，[© OpenStreetMap contributors，ODbL](https://www.openstreetmap.org/copyright)。
 - 原创代码与造型采用 [MIT](LICENSE)。地形和包含地形的导出文件须保留 [Copernicus 数据许可和声明](public/DATA.txt)。另附 [Three.js 许可](public/THREE-LICENSE.txt)。
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/zhangye-danxia-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/zhangye-danxia.webp" alt="张掖七彩丹霞 · Zhangye Rainbow Mountains"><br><strong>张掖七彩丹霞</strong><br><sub>Zhangye Rainbow Mountains</sub></a><br><a href="https://github.com/ironadd/zhangye-danxia-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/tianshan-tianchi-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/tianshan-tianchi.webp" alt="天山天池 · Heavenly Lake of Tianshan"><br><strong>天山天池</strong><br><sub>Heavenly Lake of Tianshan</sub></a><br><a href="https://github.com/ironadd/tianshan-tianchi-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/danxiashan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/danxiashan.webp" alt="丹霞山 · Mount Danxia"><br><strong>丹霞山</strong><br><sub>Mount Danxia</sub></a><br><a href="https://github.com/ironadd/danxiashan-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
